@@ -83,7 +83,7 @@ jobs:
           path: arcreel
           persist-credentials: false
 
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           python-version: "3.12"
           enable-cache: false
@@ -106,7 +106,7 @@ jobs:
       - name: Create App token
         id: app-token
         if: env.USE_APP_TOKEN == 'true'
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           client-id: ${{ secrets.MARKET_APP_CLIENT_ID }}
           private-key: ${{ secrets.MARKET_APP_PRIVATE_KEY }}
